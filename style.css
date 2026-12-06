@@ -1,0 +1,236 @@
+.parent{
+    margin: auto;
+    width: 85%;
+ * {
+        box-sizing: border-box;
+ }
+}
+body{
+    background-color: #ecf3fc;
+}
+.test{
+    width: 85%;
+    margin: auto;
+    margin-top: 20px;
+    background-color: #164273;
+    text-align: center;
+    color: white;
+    padding: 30px;
+    border-radius:20px ;
+}
+.test p{
+    color: #9ec6f4;
+
+}
+.test button{
+    padding: 10px 30px;
+    background-color:#335382;
+    border-radius: 50px;
+    border: 1px #5e779c solid;
+    color: white;
+    display: inline;
+}
+.about{
+    width: 85%;
+    margin: auto;
+    margin-top: 20px;
+    background-color: white;
+    color: black;
+    padding: 30px;
+    border-radius:20px ;
+} 
+.about p{
+    color: black;
+    padding-top: 10px;
+    margin-bottom: 20px;
+    margin-left: 0;
+    margin-top: 20px;
+}
+.about button{
+    color: white;
+    border-radius: 10px;
+    background-color: #3264ae;
+    padding: 15px 20px;
+    border: #3264ae;
+}
+img{
+    width: 150px;
+    height: 150px;
+    margin-right: 25px;
+    margin-top: 20px;
+    border-radius: 50%; 
+    border: 2px solid #d9e6f4;
+    float: left;
+}
+ h2{
+    margin-top: auto;
+    color: #164273;
+    
+}
+hr{
+    
+    color:#9ec6f4 ;
+}
+button{
+    color: white;
+    border-radius: 5px;
+    background-color: #3264ae;
+    padding: 15px 20px;
+}
+.clear{
+    clear: both;
+}
+span{
+    color: #3264ae;
+    font-size: 18px;
+    font-weight: bold;
+}
+.skills{
+    width: 85%;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+    color: black;
+    padding: 30px;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+.box{
+    width: 18%;
+    background-color: #fcfeff;
+    padding: 10px;
+    margin: 15px;
+    border-radius: 10px;
+    float: left;
+    margin-left: 20px;
+    border: 1px #9ec6f4 solid;
+}
+.box h4{
+    color: #3264ae;
+    font-weight: bold;
+} 
+.box p{
+    margin: 10px;
+    padding: 10px;
+
+}
+.clear{
+    clear: both;
+}
+.experience{
+      width: 85%;
+    margin:20px auto 24px auto;
+    margin-right: auto;
+    background-color: white;
+    color: black;
+    padding: 30px;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+.boxTow{
+    width: 100%;
+    background-color: #fafcfd;
+    padding: 20px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    border: 1px #d9e6f4 solid;
+    border-left: 4px #3a71af solid;
+}
+.boxTow img{
+    width: 60px;
+    height: 60px;
+    float: left;
+    margin-right: 15px;
+    margin-top: 5px;
+    padding: 5px;
+    border: 1px #9ec6f4 solid;
+    border-radius: 10px;
+    background-color: white; 
+}
+.boxTow h4{
+    color: #164273;
+}
+.boxTow h5{
+    color: #3264ae;
+}
+.boxTow h2{
+    margin-top: auto;
+    color: #164273;
+}
+.boxTow p{
+    color: black;
+}
+.boxTow h4,.boxTow h5,.boxTow p{
+    margin-left: 90px;
+    text-align: left;
+    margin-top: 5px;
+}
+.boxTow p:last-child{
+    margin-left: 0;
+    text-align: left;
+    clear: both;
+}
+
+.contact{
+    width: 85%;
+     margin: auto;
+     margin-top: 20px;
+    background-color: #164273;
+    color: white;
+    border-radius: 20px;
+    padding: 30px;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+.contact h2{
+    color: white;
+
+}
+.contact hr{ 
+     border-top: 1px #9ec6f4 solid ;
+}
+.contact button{
+    padding: 10px 20px;
+    margin: 5px;
+    background-color:#335382;
+    border-radius: 10px;
+    border: 1px #5e779c solid;
+    color: white;
+    
+} 
+.doe{
+    
+     width: 85%;
+    margin: auto;
+    margin-top: 20px;
+    background-color:#021838;
+    box-sizing: border-box;
+    color: white;
+    border-radius: 20px;
+    text-align: center;
+    padding: 20px;
+    
+}
+.doe span{
+    color: #9cc1f8;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
